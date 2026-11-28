@@ -2,14 +2,14 @@
 
 Parallel performance analysis of a **Monte-Carlo estimation of pi** (**Workload: Option 3**).
 A serial version (T_S) is compared with a parallel version built on Python `multiprocessing` (T_P)
-for p = 1, 2, 4, 8 workers and n = 10^6, 10^7, 10^8 samples. Each run is repeated 5 times and the median is used.
-From the timings the project computes speedup, efficiency, cost, total overhead and serial fraction, and plots them.
+for p = 1, 2, 4, 8 workers and n = 10^6, 10^7, 10^8 samples. Each run is repeated 5 times, and the median is used.
+From the timings, the project computes speedup, efficiency, cost, total overhead, and serial fraction, and plots them.
 
 ## Machine specs
-- CPU: <CPU model>
-- Cores / threads: <physical cores> / <logical threads>
-- RAM: <RAM in GB>
-- OS: <operating system>
+- CPU: AMD Ryzen 5 7500F
+- Cores / threads:  6-Core Processor / 12 threads
+- RAM: 16 GB DDR5
+- OS: Windows 11
 
 ## Install and run
 ```
