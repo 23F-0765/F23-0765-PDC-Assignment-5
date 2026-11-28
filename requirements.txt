@@ -5,3 +5,4 @@ jupyter
 nbconvert
 ipykernel
 multiprocess
+streamlit
