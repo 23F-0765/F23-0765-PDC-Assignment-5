@@ -8,7 +8,7 @@ import tempfile
 import pandas as pd
 import streamlit as st
 
-st.set_page_config(page_title="PDC Assignment 4", layout="wide")
+st.set_page_config(page_title="PDC Assignment 5", layout="wide")
 
 # key: (c file, title, what it does, allowed process counts, default p, needs a/b range, sort output lines?)
 PROGRAMS = {
